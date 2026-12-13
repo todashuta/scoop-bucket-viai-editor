@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\Edit with &ViAI]
+@="Edit with &ViAI"
+"Icon"="$viai"
+[HKEY_CURRENT_USER\Software\Classes\*\shell\Edit with &ViAI\command]
+@="\"$viai\" \"%1\""
